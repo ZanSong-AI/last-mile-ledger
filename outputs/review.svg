@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img">
+<title>Illustrative medical supply network. November 2026 operations review.</title>
+<style>text{font-family:Inter,Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1160" height="700" rx="16" fill="#F2F6F5"/>
+<rect x="0" y="0" width="1160" height="112" rx="16" fill="#102D38"/>
+<rect x="0" y="90" width="1160" height="22" rx="0" fill="#102D38"/>
+<rect x="32" y="60" width="8" height="15" rx="2" fill="#7DE3CA"/>
+<rect x="44" y="47" width="8" height="28" rx="2" fill="#7DE3CA"/>
+<rect x="56" y="35" width="8" height="40" rx="2" fill="#7DE3CA"/>
+<text x="86" y="48" font-size="15" fill="#7DE3CA" font-weight="700" text-anchor="start">LAST MILE LEDGER</text>
+<text x="84" y="83" font-size="32" fill="#FFFFFF" font-weight="700" text-anchor="start">Supply operations review</text>
+<text x="1125" y="48" font-size="16" fill="#B0DED8" font-weight="700" text-anchor="end">30 NOV 2026     /     SYNTHETIC DATA</text>
+<text x="1125" y="81" font-size="19" fill="white" font-weight="400" text-anchor="end">Central hub    ·    Four clinics    ·    All routes</text>
+<rect x="30" y="134" width="1100" height="79" rx="10" fill="#FCE8DC"/>
+<rect x="30" y="134" width="6" height="79" rx="3" fill="#B6482C"/>
+<text x="52" y="166" font-size="24" fill="#8D371F" font-weight="700" text-anchor="start">Review lot AX-101 first</text>
+<text x="52" y="195" font-size="19" fill="#76321C" font-weight="400" text-anchor="start">172 cartons on hand  −  65 projected use  =  107 at risk before 2026-12-14.</text>
+<text x="1107" y="181" font-size="22" fill="#B6482C" font-weight="700" text-anchor="end">78% of exposure</text>
+<rect x="30" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="45" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">On-time orders</text>
+<text x="44" y="308" font-size="34" fill="#112F39" font-weight="700" text-anchor="start">76.0%</text>
+<text x="45" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">73 of 96 due</text>
+<rect x="215" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="230" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">Order cycle</text>
+<text x="229" y="308" font-size="34" fill="#112F39" font-weight="700" text-anchor="start">8.2 d</text>
+<text x="230" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">91 complete</text>
+<rect x="400" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="415" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">Hub stock</text>
+<text x="414" y="308" font-size="34" fill="#112F39" font-weight="700" text-anchor="start">1,817</text>
+<text x="415" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">Cartons on hand</text>
+<rect x="585" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="600" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">Expiry risk</text>
+<text x="599" y="308" font-size="34" fill="#B6482C" font-weight="700" text-anchor="start">137</text>
+<text x="600" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">Cartons at base rate</text>
+<rect x="770" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="785" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">Within band</text>
+<text x="784" y="308" font-size="34" fill="#0B756D" font-weight="700" text-anchor="start">88.5%</text>
+<text x="785" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">46 of 52 known</text>
+<rect x="955" y="233" width="175" height="127" rx="9" fill="white"/>
+<text x="970" y="261" font-size="17" fill="#526978" font-weight="600" text-anchor="start">Freight / order</text>
+<text x="969" y="308" font-size="34" fill="#112F39" font-weight="700" text-anchor="start">$92.11</text>
+<text x="970" y="340" font-size="15" fill="#526978" font-weight="400" text-anchor="start">Closed orders only</text>
+<rect x="30" y="380" width="540" height="254" rx="10" fill="white"/>
+<rect x="590" y="380" width="540" height="254" rx="10" fill="white"/>
+<text x="50" y="414" font-size="21" fill="#112F39" font-weight="700" text-anchor="start">Orders delivered in full by promise</text>
+<text x="610" y="414" font-size="21" fill="#112F39" font-weight="700" text-anchor="start">Cartons at risk by lot</text>
+<text x="50" y="454" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">Cedar</text>
+<rect x="144" y="440" width="217" height="14" rx="4" fill="#E5EFEC"/>
+<rect x="144" y="440" width="153.70833333333334" height="14" rx="4" fill="#0B756D"/>
+<text x="445" y="454" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">70.8%</text>
+<text x="547" y="454" font-size="17" fill="#526978" font-weight="400" text-anchor="end">17 / 24</text>
+<text x="50" y="495" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">Mesa</text>
+<rect x="144" y="481" width="217" height="14" rx="4" fill="#E5EFEC"/>
+<rect x="144" y="481" width="153.70833333333334" height="14" rx="4" fill="#0B756D"/>
+<text x="445" y="495" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">70.8%</text>
+<text x="547" y="495" font-size="17" fill="#526978" font-weight="400" text-anchor="end">17 / 24</text>
+<text x="50" y="536" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">Harbor</text>
+<rect x="144" y="522" width="217" height="14" rx="4" fill="#E5EFEC"/>
+<rect x="144" y="522" width="171.79166666666666" height="14" rx="4" fill="#0B756D"/>
+<text x="445" y="536" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">79.2%</text>
+<text x="547" y="536" font-size="17" fill="#526978" font-weight="400" text-anchor="end">19 / 24</text>
+<text x="50" y="577" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">Willow</text>
+<rect x="144" y="563" width="217" height="14" rx="4" fill="#E5EFEC"/>
+<rect x="144" y="563" width="180.83333333333334" height="14" rx="4" fill="#0B756D"/>
+<text x="445" y="577" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">83.3%</text>
+<text x="547" y="577" font-size="17" fill="#526978" font-weight="400" text-anchor="end">20 / 24</text>
+<text x="610" y="454" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">AX-101</text>
+<rect x="705" y="440" width="224" height="14" rx="4" fill="#F6EAE5"/>
+<rect x="705" y="440" width="224.0" height="14" rx="4" fill="#B6482C"/>
+<text x="985" y="454" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">107</text>
+<text x="1107" y="454" font-size="16" fill="#526978" font-weight="400" text-anchor="end">14 d left</text>
+<text x="610" y="495" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">CX-102</text>
+<rect x="705" y="481" width="224" height="14" rx="4" fill="#F6EAE5"/>
+<rect x="705" y="481" width="56.52336448598131" height="14" rx="4" fill="#B6482C"/>
+<text x="985" y="495" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">27</text>
+<text x="1107" y="495" font-size="16" fill="#526978" font-weight="400" text-anchor="end">51 d left</text>
+<text x="610" y="536" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">BX-101</text>
+<rect x="705" y="522" width="224" height="14" rx="4" fill="#F6EAE5"/>
+<rect x="705" y="522" width="4.186915887850467" height="14" rx="4" fill="#B6482C"/>
+<text x="985" y="536" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">2</text>
+<text x="1107" y="536" font-size="16" fill="#526978" font-weight="400" text-anchor="end">16 d left</text>
+<text x="610" y="577" font-size="18" fill="#112F39" font-weight="600" text-anchor="start">BX-102</text>
+<rect x="705" y="563" width="224" height="14" rx="4" fill="#F6EAE5"/>
+<rect x="705" y="563" width="2.0934579439252334" height="14" rx="4" fill="#B6482C"/>
+<text x="985" y="577" font-size="18" fill="#112F39" font-weight="700" text-anchor="end">1</text>
+<text x="1107" y="577" font-size="16" fill="#526978" font-weight="400" text-anchor="end">48 d left</text>
+<text x="50" y="614" font-size="16" fill="#526978" font-weight="400" text-anchor="start">5 open orders still count in the denominator.</text>
+<text x="610" y="614" font-size="16" fill="#526978" font-weight="400" text-anchor="start">Earliest expiry first   ·   28-day demand window</text>
+<text x="32" y="672" font-size="18" fill="#102D38" font-weight="600" text-anchor="start">Cold-chain review     /     6 flagged trips     ·     4 incomplete traces     ·     92.9% coverage</text>
+<text x="1125" y="672" font-size="14" fill="#526978" font-weight="700" text-anchor="end">DEMO   /   01</text>
+</svg>
