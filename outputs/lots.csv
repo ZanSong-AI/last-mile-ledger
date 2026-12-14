@@ -1,0 +1,13 @@
+sku,lot,expiry,days_left,on_hand,product,per_day,usable,projected_use,at_risk
+AX,AX-101,2026-12-14,14,172,Assay pack,5.0,21,65,107
+CX,CX-102,2027-01-20,51,290,Collection kit,7.04,27,263,27
+BX,BX-101,2026-12-16,16,61,Buffer kit,3.96,27,59,2
+BX,BX-102,2027-01-17,48,128,Buffer kit,3.96,27,127,1
+AX,AX-102,2027-01-14,45,99,Assay pack,5.0,21,99,0
+AX,AX-103,2027-03-13,103,140,Assay pack,5.0,21,140,0
+BX,BX-103,2027-03-14,104,151,Buffer kit,3.96,27,151,0
+CX,CX-101,2026-12-18,18,88,Collection kit,7.04,27,88,0
+CX,CX-103,2027-03-15,105,172,Collection kit,7.04,27,172,0
+DX,DX-101,2026-12-20,20,46,Dressing pack,5.93,27,46,0
+DX,DX-102,2027-01-23,54,115,Dressing pack,5.93,27,115,0
+DX,DX-103,2027-03-16,106,355,Dressing pack,5.93,27,355,0
