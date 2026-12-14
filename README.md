@@ -1,10 +1,14 @@
 # Last Mile Ledger
 
+[**▶ Open the interactive dashboard**](https://zansong-ai.github.io/last-mile-ledger/) &nbsp; · &nbsp; No sign-in required
+
+Set hub demand to **−20%** to see how many cartons could expire. Select **Mesa** to trace two open orders.
+
 **Did every carton arrive by the promised date?** A Python and SQL case study in medical supply operations. All clinics, products, orders and monitoring limits are fictional. A separate analysis uses public WHO and Global Fund data.
 
-![November review. 73 of 96 orders on time. Lot AX-101 accounts for 107 cartons at risk.](outputs/review.svg)
+[![November review. 73 of 96 orders on time. Lot AX-101 accounts for 107 cartons at risk.](outputs/review.svg)](https://zansong-ai.github.io/last-mile-ledger/)
 
-[Client service review](outputs/client.md)  ·  [Procurement decisions](outputs/procurement.md)  ·  [Donor update](outputs/donor.md)  ·  [Public data audit](outputs/public-check.md)
+[Static scorecard](outputs/review.svg)  ·  [Client service review](outputs/client.md)  ·  [Procurement decisions](outputs/procurement.md)  ·  [Donor update](outputs/donor.md)  ·  [Public data audit](outputs/public-check.md)
 
 ## One order, two answers
 
