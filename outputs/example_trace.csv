@@ -1,0 +1,4 @@
+serial,lot,sku,event_day,step,action,location,shipment
+S-1001B-01,AX-101,AX,2026-09-01,1,receiving,Central hub,
+S-1001B-01,AX-101,AX,2026-10-29,2,shipping,Central hub,S-1001B
+S-1001B-01,AX-101,AX,2026-11-03,3,receiving,Cedar,S-1001B
