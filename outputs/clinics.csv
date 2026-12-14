@@ -1,0 +1,5 @@
+clinic,due,on_time,overdue,late,otd_pct,requested,delivered,mean_cycle_days,freight_per_closed_usd
+Cedar,24,17,1,6,70.8,143,134,7.9,87.23
+Mesa,24,17,2,5,70.8,142,134,9.9,111.74
+Harbor,24,19,1,4,79.2,146,139,8.7,98.43
+Willow,24,20,1,3,83.3,145,141,6.6,71.88
