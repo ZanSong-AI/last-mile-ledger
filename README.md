@@ -52,4 +52,4 @@ python3 -m venv .venv
 
 [Schema](schema.sql) · [Metric definitions](docs/definitions.md) · [Traceability field map](docs/traceability.md) · [Test cases](tests/test_operations.py)
 
-Independent portfolio demonstration built with AI assistance. The code, fixtures and calculated outputs are provided for review. No employer data, coursework source code, clinical records or live connections are used. No real-world release or compliance decision should rely on this example.
+The repository includes the code, simulated inputs and calculated results for review. No employer data, coursework source code, clinical records or live connections are used. No real-world release or compliance decision should rely on this example.
